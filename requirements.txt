@@ -1,0 +1,6 @@
+confluent-kafka==2.3.0
+pyarrow==16.0.0
+python-dotenv==1.0.1
+pandas==2.2.0
+adlfs==2024.4.0
+fsspec==2024.3.1
